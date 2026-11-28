@@ -1,5 +1,16 @@
 # Market Intelligence Tracker
 
+**Live demo:** https://marketing-intelligence-tracker.vercel.app · **Free to run** · **Every claim linked to its source**
+
+| | |
+|---|---|
+| **What it is** | An India-first market intelligence workspace: research any company or competitor from free public sources and get a consultant-style strategy deck in about 30 seconds. |
+| **Who it's for** | Founders, marketers and analysts who need trustworthy competitive research without paid data tools. |
+| **Why it's different** | Findings are quoted and linked; AI summaries are checked against their sources and unverifiable numbers are rejected. |
+| **Status** | Hackathon MVP, deployed on free tiers (Vercel + Render). |
+
+---
+
 **India-first AI market intelligence for businesses.** Company and competitor tracking, on-demand market research from **free public sources**, and government, policy and tender discovery. Findings are structured, labelled by provenance and linked to their sources. The demo vertical is Indian EV and mobility; the architecture is industry-agnostic.
 
 > Built on [`yassnemo/compete`](https://github.com/yassnemo/compete) (MIT). The upstream licence and attribution are retained; the original README follows below.
