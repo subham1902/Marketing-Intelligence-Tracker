@@ -1,5 +1,7 @@
 # Market Intelligence Tracker
 
+**Live app: https://marketing-intelligence-tracker.vercel.app**
+
 **India-first AI market intelligence for businesses.** Company and competitor tracking, on-demand market research from **free public sources**, and government, policy and tender discovery. Findings are structured, labelled by provenance and linked to their sources. The demo vertical is Indian EV and mobility; the architecture is industry-agnostic.
 
 > Built on [`yassnemo/compete`](https://github.com/yassnemo/compete) (MIT). The upstream licence and attribution are retained; the original README follows below.
